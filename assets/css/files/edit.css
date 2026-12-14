@@ -1,0 +1,262 @@
+
+/* =========================================
+   STATE LIFE FILETRACK
+   EDIT FILE PAGE
+   Navy Blue + Turquoise + White
+========================================= */
+
+.edit-file-page {
+    min-height: 100vh;
+    padding: 35px 25px;
+    background: #e9eaed;
+    color: #18344f;
+    font-family: Arial, sans-serif;
+}
+
+.edit-file-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* PAGE HEADING */
+
+.edit-page-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.edit-eyebrow {
+    color: #27a9bb;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.edit-page-heading h1 {
+    color: #173f69;
+    font-size: 29px;
+    margin: 8px 0;
+    font-weight: 800;
+}
+
+.edit-page-heading p {
+    color: #7d8b9d;
+    font-size: 14px;
+    margin: 0;
+}
+
+.edit-file-number {
+    padding: 13px 20px;
+    background: #173f69;
+    color: white;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+/* FORM CARD */
+
+.edit-form-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 5px 22px rgba(23, 63, 105, 0.07);
+}
+
+.edit-card-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding-bottom: 22px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #edf1f5;
+}
+
+.edit-heading-icon {
+    width: 46px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e6f8fa;
+    color: #168da0;
+    border-radius: 12px;
+    font-size: 23px;
+}
+
+.edit-card-heading h2 {
+    color: #173f69;
+    font-size: 19px;
+    margin: 0 0 6px;
+}
+
+.edit-card-heading p {
+    color: #8a97a7;
+    font-size: 12px;
+    margin: 0;
+}
+
+/* MESSAGES */
+
+.edit-message {
+    padding: 13px 16px;
+    margin-bottom: 22px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.edit-message.success {
+    background: #e7f8ee;
+    color: #18834c;
+    border: 1px solid #bce8ce;
+}
+
+.edit-message.error {
+    background: #fff0f0;
+    color: #c03939;
+    border: 1px solid #f3caca;
+}
+
+/* FORM */
+
+.edit-form-group {
+    margin-bottom: 22px;
+}
+
+.edit-form-group label {
+    display: block;
+    color: #173f69;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+.edit-form-group input,
+.edit-form-group textarea,
+.edit-form-group select {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 14px;
+    border: 1px solid #dce4ec;
+    background: #fbfcfe;
+    color: #34495e;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    outline: none;
+    transition: 0.2s ease;
+}
+
+.edit-form-group input:focus,
+.edit-form-group textarea:focus,
+.edit-form-group select:focus {
+    border-color: #27a9bb;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(39, 169, 187, 0.10);
+}
+
+.edit-form-group input:disabled {
+    background: #edf1f5;
+    color: #77879a;
+    cursor: not-allowed;
+}
+
+.edit-form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+    line-height: 1.6;
+}
+
+.edit-form-group small {
+    display: block;
+    color: #91a0af;
+    font-size: 11px;
+    margin-top: 7px;
+}
+
+/* ACTION BUTTONS */
+
+.edit-form-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    border-top: 1px solid #edf1f5;
+    padding-top: 23px;
+    margin-top: 10px;
+}
+
+.edit-back-btn,
+.edit-update-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    border: none;
+    border-radius: 8px;
+    padding: 13px 21px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.edit-back-btn {
+    color: #173f69;
+    background: #f0f3f7;
+    border: 1px solid #dce4ec;
+}
+
+.edit-update-btn {
+    color: white;
+    background: #173f69;
+}
+
+.edit-update-btn:hover {
+    background: #27a9bb;
+    transform: translateY(-2px);
+}
+
+.edit-back-btn:hover {
+    background: #e3edf5;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 650px) {
+
+    .edit-file-page {
+        padding: 20px 12px;
+    }
+
+    .edit-page-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .edit-page-heading h1 {
+        font-size: 24px;
+    }
+
+    .edit-form-card {
+        padding: 20px 15px;
+    }
+
+    .edit-form-actions {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    .edit-back-btn,
+    .edit-update-btn {
+        width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+    }
+}

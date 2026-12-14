@@ -1,0 +1,318 @@
+
+/* ==========================================================
+   STATE LIFE - RECEIVED FILES
+   Premium White Container | Navy | Turquoise | Gold
+========================================================== */
+
+/* PAGE BACKGROUND */
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #e9eaed !important;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #172b45;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* ==========================================================
+   MAIN WHITE CONTAINER
+========================================================== */
+
+body .received-page {
+    display: block !important;
+    width: 94% !important;
+    max-width: 1500px !important;
+    min-height: 500px;
+
+    margin: 30px auto !important;
+    padding: 30px !important;
+
+    background: #ffffff !important;
+    border: 1px solid #edf0f4 !important;
+    border-radius: 20px !important;
+
+    box-shadow: 0 8px 30px rgba(23, 63, 105, .08) !important;
+}
+
+/* ==========================================================
+   PAGE HEADER
+========================================================== */
+
+.received-page .received-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    margin-bottom: 25px;
+    padding: 5px 2px 22px;
+
+    border-bottom: 1px solid #edf0f4;
+}
+
+.received-page .received-header h1 {
+    margin: 0 0 7px;
+    color: #153b62;
+    font-size: 27px;
+    font-weight: 800;
+}
+
+.received-page .received-header p {
+    margin: 0;
+    color: #718096;
+    font-size: 13px;
+}
+
+/* BACK BUTTON */
+
+.received-page .back-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 11px 17px;
+
+    color: #ffffff;
+    background: #173f69;
+
+    text-decoration: none;
+    border-radius: 8px;
+
+    font-size: 12px;
+    font-weight: bold;
+    transition: .25s;
+}
+
+.received-page .back-link:hover {
+    color: #ffffff;
+    background: #0e2c4b;
+    transform: translateY(-2px);
+}
+
+/* ==========================================================
+   RECEIVED STATISTICS CARD
+========================================================== */
+
+.received-page .received-stat {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    width: 100%;
+    max-width: 300px;
+    min-height: 100px;
+
+    padding: 20px 22px;
+    margin-bottom: 25px;
+
+    background: #ffffff;
+    border: 1px solid #e5ebf3;
+    border-left: 4px solid #27a9bb;
+    border-radius: 14px;
+
+    box-shadow: 0 5px 18px rgba(20, 45, 75, .05);
+    transition: .25s;
+}
+
+.received-page .received-stat:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 22px rgba(20, 45, 75, .09);
+}
+
+.received-page .received-stat span {
+    display: block;
+    color: #75869a;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.received-page .received-stat strong {
+    color: #128b83;
+    font-size: 30px;
+    font-weight: 800;
+}
+
+/* ==========================================================
+   RECEIVED FILES TABLE CARD
+========================================================== */
+
+.received-page .received-card {
+    display: block;
+    width: 100%;
+    padding: 25px;
+
+    background: #ffffff;
+    border: 1px solid #e5ebf3;
+    border-radius: 16px;
+
+    box-shadow: 0 5px 18px rgba(20, 45, 75, .05);
+}
+
+.received-page .received-card h2 {
+    color: #173f69;
+    font-size: 18px;
+    font-weight: 800;
+    margin: 0 0 20px;
+}
+
+/* ==========================================================
+   TABLE WRAPPER
+========================================================== */
+
+.received-page .table-wrap {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+
+    border: 1px solid #e8edf3;
+    border-radius: 11px;
+}
+
+/* TABLE */
+
+.received-page .received-table {
+    width: 100%;
+    min-width: 950px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.received-page .received-table th {
+    padding: 15px 13px;
+
+    background: #173f69 !important;
+    color: #ffffff !important;
+
+    text-align: left;
+    font-size: 11px;
+    font-weight: 750;
+    white-space: nowrap;
+}
+
+.received-page .received-table td {
+    padding: 14px 13px;
+
+    border-bottom: 1px solid #edf1f6;
+    color: #42546b;
+
+    font-size: 12px;
+    vertical-align: middle;
+}
+
+.received-page .received-table tbody tr {
+    transition: .2s;
+}
+
+.received-page .received-table tbody tr:hover td {
+    background: #f7fafc;
+}
+
+.received-page .received-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+/* FILE NUMBER */
+
+.received-page .received-table .file-number {
+    color: #147f9b;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+/* RECEIVED BADGE */
+
+.received-page .received-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+
+    padding: 7px 11px;
+
+    border-radius: 20px;
+    color: #13845e;
+    background: #e7f8ef;
+
+    font-size: 10px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* ==========================================================
+   EMPTY STATE
+========================================================== */
+
+.received-page .empty-state {
+    text-align: center;
+    padding: 45px 15px;
+    color: #718096;
+}
+
+.received-page .empty-state strong {
+    display: block;
+    color: #173f69;
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+/* ==========================================================
+   ERROR MESSAGE
+========================================================== */
+
+.received-page .error-message {
+    background: #fff0f0;
+    color: #b42318;
+
+    padding: 15px;
+    border: 1px solid #ffd0d0;
+    border-radius: 9px;
+
+    margin-bottom: 20px;
+    font-size: 13px;
+}
+
+/* ==========================================================
+   RESPONSIVE TABLET
+========================================================== */
+
+@media (max-width: 900px) {
+    body .received-page {
+        width: 96% !important;
+        padding: 22px !important;
+    }
+}
+
+/* ==========================================================
+   RESPONSIVE MOBILE
+========================================================== */
+
+@media (max-width: 600px) {
+    body .received-page {
+        width: 96% !important;
+        padding: 15px !important;
+        margin: 15px auto !important;
+        border-radius: 15px !important;
+    }
+
+    .received-page .received-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .received-page .received-header h1 {
+        font-size: 22px;
+    }
+
+    .received-page .received-stat {
+        max-width: 100%;
+    }
+
+    .received-page .received-card {
+        padding: 14px;
+    }
+}

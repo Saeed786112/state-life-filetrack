@@ -1,0 +1,578 @@
+
+/* ==========================================================
+   STATE LIFE FILETRACK
+   EDIT USER PAGE - PREMIUM CONNECTED WHITE CARD THEME
+========================================================== */
+
+:root {
+    --ft-blue: #173f69;
+    --ft-blue-dark: #123457;
+    --ft-teal: #27a9bb;
+    --ft-teal-dark: #148fa7;
+    --ft-gold: #d6a63c;
+    --ft-page: #e9eaed;
+    --ft-ink: #14243a;
+    --ft-muted: #7d8b9b;
+    --ft-border: #e8edf2;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* ==========================================================
+   PAGE BACKGROUND
+========================================================== */
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--ft-page);
+    color: var(--ft-ink);
+}
+
+/* ==========================================================
+   MAIN PAGE CONTAINER
+========================================================== */
+
+.edit-user-page {
+    min-height: 100vh;
+    width: 100%;
+    padding: 30px 25px;
+    background: var(--ft-page);
+}
+
+.edit-user-container {
+    width: 100%;
+    max-width: 1500px;
+    margin: 0 auto;
+
+    padding: 25px 28px 30px;
+
+    background: #ffffff;
+
+    border: 1px solid #edf0f4;
+    border-radius: 18px;
+
+    box-shadow: 0 6px 25px rgba(23,63,105,.07);
+}
+
+/* ==========================================================
+   NAVBAR CONNECTION
+========================================================== */
+
+.edit-user-container > .ft-navbar {
+    width: 100%;
+    max-width: none;
+    margin: 0 0 30px;
+}
+
+/* ==========================================================
+   PAGE HEADER
+========================================================== */
+
+.edit-user-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 20px;
+    flex-wrap: wrap;
+
+    margin-bottom: 28px;
+    padding: 8px 3px 22px;
+
+    border-bottom: 1px solid #edf0f4;
+}
+
+.edit-user-header h1 {
+    margin: 0 0 9px;
+
+    color: var(--ft-blue);
+
+    font-size: 29px;
+    font-weight: 850;
+    letter-spacing: -.5px;
+}
+
+.edit-user-header p {
+    margin: 0;
+
+    color: var(--ft-muted);
+
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* ==========================================================
+   BACK BUTTON
+========================================================== */
+
+.edit-back-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    min-height: 44px;
+    padding: 12px 20px;
+
+    color: #ffffff !important;
+    background: linear-gradient(135deg, var(--ft-blue), #247ca0);
+
+    border: 1px solid var(--ft-blue);
+    border-radius: 9px;
+
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 750;
+
+    box-shadow: 0 4px 12px rgba(23,63,105,.13);
+
+    transition: .25s ease;
+}
+
+.edit-back-btn:hover {
+    color: var(--ft-blue) !important;
+    background: linear-gradient(135deg, #f5dfa0, var(--ft-gold));
+    border-color: var(--ft-gold);
+    transform: translateY(-2px);
+}
+
+/* ==========================================================
+   EDIT USER CARD
+========================================================== */
+
+.edit-user-card {
+    width: 100%;
+
+    padding: 38px 40px;
+
+    background: #ffffff;
+
+    border: 1px solid #e8edf2;
+    border-radius: 15px;
+
+    box-shadow: 0 7px 25px rgba(23,63,105,.06);
+}
+
+/* ==========================================================
+   CARD HEADING
+========================================================== */
+
+.edit-user-card h2 {
+    margin: 0 0 10px;
+
+    color: var(--ft-blue);
+
+    font-size: 21px;
+    font-weight: 850;
+}
+
+.edit-description {
+    margin: 0 0 30px;
+
+    color: var(--ft-muted);
+
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* ==========================================================
+   FORM GRID
+========================================================== */
+
+.edit-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 25px 28px;
+}
+
+.edit-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    min-width: 0;
+}
+
+.edit-form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+/* ==========================================================
+   FORM LABELS
+========================================================== */
+
+.edit-form-group label {
+    color: #263d56;
+
+    font-size: 13px;
+    font-weight: 750;
+}
+
+/* ==========================================================
+   INPUTS AND SELECTS
+========================================================== */
+
+.edit-form-group input,
+.edit-form-group select {
+    width: 100%;
+    min-height: 53px;
+
+    padding: 13px 16px;
+
+    color: #263d56;
+    background: #fbfcfd;
+
+    border: 1px solid #dce4ed;
+    border-radius: 9px;
+
+    outline: none;
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 550;
+
+    transition: .25s ease;
+}
+
+.edit-form-group input:hover,
+.edit-form-group select:hover {
+    border-color: #b7dce2;
+}
+
+.edit-form-group input:focus,
+.edit-form-group select:focus {
+    background: #ffffff;
+
+    border-color: var(--ft-teal);
+
+    box-shadow: 0 0 0 4px rgba(39,169,187,.10);
+}
+
+.edit-form-group input[readonly] {
+    color: #708195;
+    background: #f0f3f6;
+    cursor: not-allowed;
+}
+
+/* ==========================================================
+   FIELD DESCRIPTION
+========================================================== */
+
+.edit-form-group small {
+    color: #8995a3;
+
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+/* ==========================================================
+   SECTION TITLE
+========================================================== */
+
+.edit-section-title {
+    grid-column: 1 / -1;
+
+    margin-top: 12px;
+    padding-bottom: 14px;
+
+    color: var(--ft-blue);
+
+    border-bottom: 2px solid #e8edf3;
+
+    font-size: 15px;
+    font-weight: 850;
+}
+
+/* ==========================================================
+   ERROR / SUCCESS MESSAGES
+========================================================== */
+
+.edit-message {
+    padding: 15px 18px;
+    margin-bottom: 24px;
+
+    border-radius: 9px;
+
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.7;
+}
+
+.edit-message.error {
+    color: #a52b35;
+    background: #fff0f0;
+    border: 1px solid #f4cccc;
+    border-left: 4px solid #d94b55;
+}
+
+/* ==========================================================
+   FORM ACTIONS
+========================================================== */
+
+.edit-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    gap: 15px;
+
+    margin-top: 38px;
+    padding-top: 25px;
+
+    border-top: 1px solid #e8edf3;
+}
+
+/* COMMON BUTTON */
+
+.edit-cancel-btn,
+.edit-save-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    min-width: 135px;
+    min-height: 48px;
+
+    padding: 13px 22px;
+
+    border-radius: 9px;
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 800;
+
+    text-decoration: none;
+    cursor: pointer;
+
+    transition: .25s ease;
+}
+
+/* CANCEL */
+
+.edit-cancel-btn {
+    color: #42566d !important;
+    background: #f0f3f6;
+
+    border: 1px solid #dce4ed;
+}
+
+.edit-cancel-btn:hover {
+    color: var(--ft-blue) !important;
+    background: #e3ebf1;
+    transform: translateY(-2px);
+}
+
+/* SAVE */
+
+.edit-save-btn {
+    color: #ffffff;
+
+    background: linear-gradient(
+        135deg,
+        var(--ft-blue),
+        #247ca0
+    );
+
+    border: 1px solid #247ca0;
+
+    box-shadow: 0 5px 13px rgba(23,63,105,.14);
+}
+
+.edit-save-btn:hover {
+    color: var(--ft-blue);
+
+    background: linear-gradient(
+        135deg,
+        #f5dfa0,
+        var(--ft-gold)
+    );
+
+    border-color: var(--ft-gold);
+
+    transform: translateY(-2px);
+}
+
+/* ==========================================================
+   DARK MODE
+========================================================== */
+
+body.dark .edit-user-page {
+    background: #101c2b;
+}
+
+body.dark .edit-user-container,
+body.dark .edit-user-card {
+    background: #172538;
+    border-color: #2a3b4f;
+}
+
+body.dark .edit-user-header h1,
+body.dark .edit-user-card h2,
+body.dark .edit-section-title {
+    color: #e8f0f8;
+}
+
+body.dark .edit-user-header p,
+body.dark .edit-description,
+body.dark .edit-form-group small {
+    color: #a7b8c9;
+}
+
+body.dark .edit-form-group label {
+    color: #d8e5f3;
+}
+
+body.dark .edit-form-group input,
+body.dark .edit-form-group select {
+    color: #e5edf5;
+    background: #20344a;
+    border-color: #344c62;
+}
+
+body.dark .edit-form-group input[readonly] {
+    background: #26384b;
+}
+
+body.dark .edit-form-actions,
+body.dark .edit-user-header {
+    border-color: #344c62;
+}
+
+/* ==========================================================
+   TABLET RESPONSIVE
+========================================================== */
+
+@media (max-width: 900px) {
+
+    .edit-user-page {
+        padding: 22px 16px;
+    }
+
+    .edit-user-container {
+        padding: 22px 20px;
+    }
+
+    .edit-user-card {
+        padding: 30px 25px;
+    }
+}
+
+/* ==========================================================
+   MOBILE RESPONSIVE
+========================================================== */
+
+@media (max-width: 650px) {
+
+    .edit-user-page {
+        padding: 12px;
+    }
+
+    .edit-user-container {
+        padding: 15px 12px 20px;
+        border-radius: 13px;
+    }
+
+    .edit-user-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+
+        padding: 5px 2px 20px;
+    }
+
+    .edit-user-header h1 {
+        font-size: 24px;
+    }
+
+    .edit-user-header p {
+        font-size: 12px;
+    }
+
+    .edit-user-card {
+        padding: 24px 17px;
+        border-radius: 12px;
+    }
+
+    .edit-user-card h2 {
+        font-size: 19px;
+    }
+
+    .edit-form-grid {
+        grid-template-columns: 1fr;
+        gap: 21px;
+    }
+
+    .edit-form-group.full-width,
+    .edit-section-title {
+        grid-column: 1;
+    }
+
+    .edit-form-actions {
+        flex-direction: column-reverse;
+        gap: 11px;
+    }
+
+    .edit-form-actions a,
+    .edit-form-actions button {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .edit-back-btn {
+        width: 100%;
+    }
+}
+
+/* ==========================================================
+   SMALL MOBILE
+========================================================== */
+
+@media (max-width: 380px) {
+
+    .edit-user-container {
+        padding: 12px 9px;
+    }
+
+    .edit-user-card {
+        padding: 20px 13px;
+    }
+
+    .edit-user-header h1 {
+        font-size: 21px;
+    }
+
+    .edit-form-group input,
+    .edit-form-group select {
+        min-height: 49px;
+        padding: 11px 12px;
+    }
+}
+/* ==========================================================
+   AUTO GENERATED USERNAME & EMPLOYEE ID
+========================================================== */
+
+.edit-form-group input[readonly] {
+    color: #1456a0 !important;
+    background: #edf6fa !important;
+    border: 1px solid #c9e5ec !important;
+    font-weight: 750 !important;
+    letter-spacing: .4px;
+    cursor: not-allowed;
+}
+
+.edit-form-group input[readonly]:focus {
+    box-shadow: none !important;
+}
+
+body.dark .edit-form-group input[readonly] {
+    color: #8bd9e5 !important;
+    background: #26384b !important;
+    border-color: #365b70 !important;
+}

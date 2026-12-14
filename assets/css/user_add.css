@@ -1,0 +1,493 @@
+
+/* ==========================================================
+   STATE LIFE FILETRACK
+   ADD NEW USER - HEADER ALIGNED PREMIUM DESIGN
+========================================================== */
+
+:root {
+    --ft-blue: #173f69;
+    --ft-royal: #1456a0;
+    --ft-dark: #071e38;
+    --ft-navy: #102d4f;
+    --ft-turquoise: #27a9bb;
+    --ft-gold: #d6a63c;
+
+    --ft-bg: #e9eaed;
+    --ft-white: #ffffff;
+    --ft-light: #f7f9fc;
+
+    --ft-text: #263445;
+    --ft-muted: #718096;
+    --ft-border: #e1e7ef;
+
+    --ft-shadow: 0 5px 20px rgba(15,40,70,.07);
+    --ft-transition: all .25s ease;
+}
+
+/* RESET */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body.add-user-body {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 28px 3vw !important;
+    background: var(--ft-bg) !important;
+    color: var(--ft-text);
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.6;
+}
+
+body.add-user-body a {
+    text-decoration: none;
+}
+
+body.add-user-body button,
+body.add-user-body input,
+body.add-user-body select {
+    font-family: inherit;
+}
+
+/* ==========================================================
+   MAIN WHITE CONTAINER
+========================================================== */
+
+body.add-user-body .add-user-page {
+    display: block;
+    width: 100% !important;
+    max-width: 1500px !important;
+    margin: 0 auto !important;
+    padding: 0 30px 25px !important;
+
+    background: var(--ft-white) !important;
+    border: 1px solid #e8edf3;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(23,63,105,.08);
+}
+
+body.add-user-body .add-user-container {
+    display: block;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+}
+
+/* ==========================================================
+   HEADER NAVBAR
+   Header include is the first child of add-user-container.
+   Match its width with the page content.
+========================================================== */
+
+body.add-user-body .add-user-container > :first-child {
+    display: block;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+
+    margin: 0 !important;
+    box-sizing: border-box !important;
+}
+
+/* Known header wrapper, if present */
+
+body.add-user-body .add-user-container .ft-topbar {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    box-sizing: border-box !important;
+}
+
+/* Keep header inside the same white shell */
+
+body.add-user-body .add-user-container .ft-topbar {
+    background: var(--ft-white);
+    border-radius: 0;
+}
+
+/* ==========================================================
+   PAGE HEADING
+========================================================== */
+
+body.add-user-body .add-user-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    width: 100% !important;
+    max-width: 100% !important;
+
+    margin: 0 0 25px !important;
+    padding: 8px 0 22px !important;
+
+    background: var(--ft-white);
+    border-bottom: 1px solid #edf0f4;
+}
+
+body.add-user-body .add-user-header h1 {
+    margin: 0 0 5px;
+    color: var(--ft-blue) !important;
+    font-size: 27px;
+    font-weight: 750;
+    letter-spacing: -.5px;
+}
+
+body.add-user-body .add-user-header p {
+    margin: 0;
+    color: var(--ft-muted) !important;
+    font-size: 14px;
+}
+
+/* ==========================================================
+   MAIN FORM CARD
+========================================================== */
+
+body.add-user-body .add-user-card {
+    display: block;
+    width: 100% !important;
+    max-width: 100% !important;
+
+    padding: 32px !important;
+
+    background: var(--ft-white) !important;
+    border: 1px solid #e8edf3 !important;
+    border-radius: 15px !important;
+    box-shadow: var(--ft-shadow) !important;
+}
+
+body.add-user-body .add-user-card-heading {
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+body.add-user-body .form-section-title {
+    margin: 0 0 5px;
+    padding-left: 13px;
+
+    color: var(--ft-blue) !important;
+    font-size: 20px;
+    font-weight: 750;
+
+    border-left: 4px solid var(--ft-turquoise);
+}
+
+body.add-user-body .form-section-description {
+    margin: 7px 0 0;
+    color: var(--ft-muted) !important;
+    font-size: 13px;
+}
+
+/* ==========================================================
+   FORM GRID
+========================================================== */
+
+body.add-user-body .form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 23px 25px;
+    width: 100%;
+}
+
+body.add-user-body .form-group {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+body.add-user-body .form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+/* Labels */
+
+body.add-user-body .form-group label {
+    margin-bottom: 8px;
+    color: var(--ft-navy) !important;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* Inputs and selects */
+
+body.add-user-body .form-group input,
+body.add-user-body .form-group select {
+    display: block;
+    width: 100%;
+    height: 47px;
+    padding: 0 14px;
+
+    background: var(--ft-white) !important;
+    color: var(--ft-text) !important;
+
+    border: 1px solid var(--ft-border) !important;
+    border-radius: 9px !important;
+
+    outline: none;
+    font-size: 13px;
+    transition: var(--ft-transition);
+}
+
+body.add-user-body .form-group input::placeholder {
+    color: #9aa6b5;
+}
+
+body.add-user-body .form-group input:focus,
+body.add-user-body .form-group select:focus {
+    border-color: var(--ft-turquoise) !important;
+    box-shadow: 0 0 0 3px rgba(39,169,187,.13) !important;
+}
+
+body.add-user-body .form-group input[readonly] {
+    background: #edf6fa !important;
+    color: var(--ft-royal) !important;
+    font-weight: 750;
+    border-color: #c9e5ec !important;
+}
+
+body.add-user-body .form-group select {
+    cursor: pointer;
+}
+
+body.add-user-body .form-group select option {
+    background: var(--ft-white);
+    color: var(--ft-text);
+}
+
+/* Hints */
+
+body.add-user-body .form-hint {
+    display: block;
+    margin-top: 7px;
+    color: var(--ft-muted) !important;
+    font-size: 11px;
+}
+
+/* ==========================================================
+   FORM MESSAGES
+========================================================== */
+
+body.add-user-body .form-message {
+    padding: 14px 17px;
+    margin-bottom: 22px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+body.add-user-body .form-error {
+    color: #a52c37 !important;
+    background: #fff0f1 !important;
+    border: 1px solid #f2c6cb;
+}
+
+body.add-user-body .form-success {
+    color: #126b49 !important;
+    background: #eaf8f1 !important;
+    border: 1px solid #bce8d1;
+}
+
+body.add-user-body .form-success a {
+    color: var(--ft-blue) !important;
+    font-weight: 750;
+    text-decoration: underline;
+}
+
+/* ==========================================================
+   FORM ACTIONS
+========================================================== */
+
+body.add-user-body .form-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 13px;
+
+    margin-top: 32px;
+    padding-top: 23px;
+
+    border-top: 1px solid var(--ft-border);
+}
+
+body.add-user-body .cancel-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 110px;
+    min-height: 44px;
+    padding: 0 20px;
+
+    background: var(--ft-white) !important;
+    color: var(--ft-blue) !important;
+
+    border: 1px solid var(--ft-blue) !important;
+    border-radius: 9px;
+
+    font-size: 13px;
+    font-weight: 700;
+    transition: var(--ft-transition);
+}
+
+body.add-user-body .cancel-btn:hover {
+    background: var(--ft-blue) !important;
+    color: var(--ft-white) !important;
+}
+
+body.add-user-body .create-user-btn {
+    min-height: 44px;
+    padding: 0 23px;
+
+    background: var(--ft-turquoise) !important;
+    color: var(--ft-white) !important;
+
+    border: 1px solid var(--ft-turquoise) !important;
+    border-radius: 9px;
+
+    font-size: 13px;
+    font-weight: 750;
+    cursor: pointer;
+    transition: var(--ft-transition);
+}
+
+body.add-user-body .create-user-btn:hover {
+    background: var(--ft-blue) !important;
+    border-color: var(--ft-blue) !important;
+    transform: translateY(-2px);
+}
+
+/* ==========================================================
+   FOOTER
+========================================================== */
+
+body.add-user-body .add-user-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+
+    width: 100%;
+    margin-top: 25px;
+    padding: 18px 0 5px;
+
+    border-top: 1px solid #edf0f4;
+
+    color: var(--ft-blue);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+body.add-user-body .add-user-footer span {
+    color: var(--ft-muted);
+    font-weight: 400;
+}
+
+/* ==========================================================
+   ACCESSIBILITY
+========================================================== */
+
+body.add-user-body button:focus-visible,
+body.add-user-body a:focus-visible,
+body.add-user-body input:focus-visible,
+body.add-user-body select:focus-visible {
+    outline: 3px solid rgba(39,169,187,.3);
+    outline-offset: 2px;
+}
+
+/* ==========================================================
+   RESPONSIVE
+========================================================== */
+
+@media (max-width: 768px) {
+
+    body.add-user-body {
+        padding: 12px !important;
+    }
+
+    body.add-user-body .add-user-page {
+        padding: 0 15px 20px !important;
+    }
+
+    body.add-user-body .add-user-card {
+        padding: 23px 20px !important;
+    }
+
+    body.add-user-body .add-user-header h1 {
+        font-size: 23px;
+    }
+
+    body.add-user-body .form-grid {
+        gap: 19px;
+    }
+}
+
+@media (max-width: 560px) {
+
+    body.add-user-body .add-user-header h1 {
+        font-size: 21px;
+    }
+
+    body.add-user-body .add-user-header p {
+        font-size: 12px;
+    }
+
+    body.add-user-body .add-user-card {
+        padding: 20px 15px !important;
+    }
+
+    body.add-user-body .form-section-title {
+        font-size: 17px;
+    }
+
+    body.add-user-body .form-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    body.add-user-body .form-group.full-width {
+        grid-column: auto;
+    }
+
+    body.add-user-body .form-actions {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    body.add-user-body .cancel-btn,
+    body.add-user-body .create-user-btn {
+        width: 100%;
+        min-height: 46px;
+    }
+
+    body.add-user-body .add-user-footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+/* ==========================================================
+   AUTO GENERATED USERNAME AND EMPLOYEE ID
+========================================================== */
+
+body.add-user-body
+.form-group input[readonly] {
+    background: #edf6fa !important;
+    color: #1456a0 !important;
+    border: 1px solid #c9e5ec !important;
+    font-weight: 750 !important;
+    letter-spacing: .4px;
+    cursor: not-allowed;
+}
+
+body.add-user-body
+.form-group input[readonly]:focus {
+    box-shadow: none !important;
+    border-color: #27a9bb !important;
+}
